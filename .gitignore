@@ -1,0 +1,7 @@
+*.o
+*.elf
+*.iso
+*.bin
+iso_root/
+result
+assets/neptune_logo.jpg
